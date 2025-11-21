@@ -1,0 +1,355 @@
+
+body {
+    margin: 0;
+    padding: 20px;
+    font-family: Arial, Helvetica, sans-serif;
+    color: #333;
+    background: 
+        linear-gradient(rgba(0,0,0,0.55), rgba(0,0,0,0.55)),
+        url("imagenes/c61a6dff78fb7c3f75e70851bb6cb7a4.jfif");
+    background-size: cover;
+    background-attachment: fixed;
+    background-repeat: no-repeat;
+}
+
+h1 {
+    text-align: center;
+    font-size: 60px;
+    color: rgb(255, 199, 227);
+    margin-bottom: 10px;
+}
+#intro{
+    color: white;
+}
+h2 {
+    font-size: 35px;
+    color: #ad1457;
+    margin-top: 50px;
+    border-left: 8px solid #f48fb1;
+    padding-left: 10px;
+}
+
+h3 {
+    font-size: 28px;
+    margin-top: 0;
+    color: #dc2776;
+}
+
+h4 {
+    font-size: 22px;
+    margin-top: 0;
+    color: #d24180;
+}
+
+.individual ul {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+.general {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    padding: 20px;
+    margin-bottom: 40px;
+    background: rgb(255, 245, 251);
+    border-radius: 15px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.12);
+}
+
+.texto {
+    flex: 1;
+    margin: auto;
+}
+
+.foto img {
+    border-radius: 10px;
+    width: 300px;
+    height: auto;
+    object-fit: cover;
+    box-shadow: 0 3px 8px rgba(0,0,0,0.2);
+}
+
+.foto p {
+    text-align: center;
+    font-size: 14px;
+    margin-top: 5px;
+    color: #444;
+}
+
+
+.carrera{
+    margin-top: 60px;
+    background: rgb(255, 245, 251);
+    padding: 25px;
+    border-radius: 15px;
+}
+
+#corea img {
+    width: 100%;
+    max-width: 600px;
+    display: block;
+    margin: 20px auto;
+    border-radius: 15px;
+}
+
+@media (max-width: 850px) {
+    .general {
+        flex-direction: column;
+        align-items: center;
+        text-align: center;
+    }
+
+    .foto img {
+        width: 80%;
+    }
+
+    h1 {
+        font-size: 45px;
+    }
+
+    h2 {
+        font-size: 28px;
+    }
+
+    h3 {
+        font-size: 23px;
+    }
+}
+
+@keyframes brillo {
+    0% { box-shadow: 0 0 12px rgba(255, 130, 255, 0.4); }
+    50% { box-shadow: 0 0 22px rgba(255, 160, 255, 0.85); }
+    100% { box-shadow: 0 0 12px rgba(255, 130, 255, 0.4); }
+}
+
+.cita {
+    position: relative;
+    font-size: 18px;
+    color: #000000;
+    padding: 28px 35px;
+    max-width: 800px;
+
+    background: rgba(255, 170, 230, 0.20);
+    backdrop-filter: blur(10px);
+
+    border: 1.5px solid rgba(255, 150, 255, 0.7);
+    border-radius: 20px;
+    animation: brillo 3s infinite ease-in-out;
+
+    font-style: italic;
+}
+
+.cita::before {
+    content: "“";
+    font-size: 75px;
+    position: absolute;
+    left: 15px;
+    top: -8px;
+    color: #dc3d7c;
+    opacity: 0.85;
+    text-shadow: 0 0 12px rgba(255, 130, 255, 1);
+}
+
+.cita span.corazon {
+    position: absolute;
+    bottom: -10px;
+    right: 30px;
+    font-size: 24px;
+    color: #ffb3f4;
+    text-shadow: 0 0 8px #ff66dd;
+}
+
+.lista{
+    border-left: 8px solid #f48fb1;
+    padding-left: 10px;
+    list-style: none;
+    font-size: 18px;
+}
+.fototts img {
+    border-radius: 10px;
+    width: 500px;
+    height: auto;
+    object-fit: cover;
+    box-shadow: 0 3px 8px rgba(0,0,0,0.2);
+    margin-bottom: 20px;
+}
+
+.tour {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+.tour li {
+    position: relative;
+    margin: 12px 0;
+    padding-left: 35px;
+}
+
+.tour li::before {
+    content: "";
+    position: absolute;
+    left: 10px;
+    top: 50%;
+    transform: translateY(-50%);
+    width: 12px;
+    height: 12px;
+    background: #d24180;
+    border-radius: 50%;
+    box-shadow: -2px 2px 8px  #d23d7e;
+}
+
+#tours h3{
+    margin-top: 20px;
+    margin-bottom: 20px;
+}
+
+#premios h3{
+    margin-top: 20px;
+    margin-bottom: 20px;
+}
+
+.premios {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+.premios li {
+    position: relative;
+    margin: 12px 0;
+    padding-left: 35px;
+}
+
+.premios li::before {
+    content: "";
+    position: absolute;
+    left: 10px;
+    top: 50%;
+    transform: translateY(-50%);
+    width: 10px;
+    height: 10px;
+    background: #d24180;
+    border-radius: 50%;
+    box-shadow: -2px 2px 8px  #d23d7e;
+}
+#curiosidades li{
+    margin-top: 15px;
+    margin-bottom: 15px;
+    font-size: 17px;
+}
+
+.album {
+    counter-reset: item;
+    list-style: none;
+    padding-left: 0;
+}
+
+.album li {
+    margin: 8px 0;
+    position: relative;
+    padding-left: 45px;
+    font-size: 18px;
+}
+
+.album li::before {
+    counter-increment: item;
+    content: counter(item) ".";
+    position: absolute;
+    left: 0;
+    top: 0;
+    font-weight: bold;
+    color: #dc2776;
+    font-size: 20px;
+    text-shadow: 0 0 6px rgba(255,120,220,0.7);
+}
+
+body {
+  padding-top: 40px;
+  scroll-behavior: smooth;
+}
+html {
+  scroll-behavior: smooth;
+}
+[id] {
+  scroll-margin-top: 90px;
+}
+.foto1 img {
+    border-radius: 10px;
+    width: 500px;
+    height: auto;
+    align-content: center;
+    object-fit: cover;
+    box-shadow: 0 3px 8px rgba(0,0,0,0.2);
+    margin-top: 20px;
+    margin-bottom: 10px;
+}
+
+.navbar { 
+    position: fixed; 
+    top: 0; left: 0; right: 0; 
+    height: 60px; background: #941045; 
+    color: #fff; 
+    display: flex; 
+    align-items: center; 
+    justify-content: left; 
+    padding: 0 25px; 
+    z-index: 999; 
+    box-shadow: 0 2px 5px rgba(0,0,0,0.3); 
+    white-space: nowrap; 
+} 
+
+.navbar .logo { 
+    font-size: 20px; 
+    font-weight: bold; 
+    letter-spacing: 1px; 
+} 
+
+.nav-links { 
+    list-style: none; 
+    display: flex; 
+    gap: 25px; 
+    flex-wrap: nowrap; 
+    overflow-x: auto; 
+    white-space: nowrap; 
+    cursor: grab; 
+}
+
+.nav-links::-webkit-scrollbar {
+    display: none; 
+} 
+
+.nav-links:active { 
+    cursor: grabbing;
+} 
+
+.nav-links li a { 
+    text-decoration: none; 
+    color: #fff; 
+    font-size: 13px; 
+    padding: 6px 10px; 
+    border-radius: 6px; 
+    transition: background 0.3s, color 0.3s; 
+    font-weight: bold; 
+} 
+
+.nav-links li a:hover { 
+    background: rgb(255, 105, 135);
+    color: white; 
+} 
+
+.nav-links.active { 
+    cursor: grabbing; 
+}
+
+.navbar .logo a {
+  color: white;
+  text-decoration: none;
+  font-weight: bold;
+  font-size: 20px;
+  line-height: 1.2;
+  display: inline-block;
+  text-align: left;
+}
